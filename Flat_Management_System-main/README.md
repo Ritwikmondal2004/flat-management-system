@@ -61,13 +61,7 @@ This project demonstrates a **real-world CRUD application** with authentication,
 3. Add flats, view approved flats, send/receive enquiries.
 4. Admin can approve/reject flats and view all sold flats.
 
----
-
-## Difficulty
-
-**Intermediate** – suitable for full-stack developers looking to build **real-world CRUD applications**.
-
----
+----
 
 ## Learning Outcomes
 
