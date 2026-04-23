@@ -78,13 +78,5 @@ This project demonstrates a **real-world CRUD application** with authentication,
 * Create **nested React routes with dashboards**
 * Connect frontend and backend seamlessly
 
----
-
-## 👍 Like, Share & Subscribe
-
-If you found this project helpful, don’t forget to **like, share & subscribe** for more full-stack tutorials!
-
----
-
-#fullstack #reactjs #nodejs #expressjs #prisma #mysql #webdevelopment #crudapp #flatmanagement #realestateapp #tutorial #coding
+--- 
 
